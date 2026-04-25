@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #050505;
+    color: #e5e5e5;
+    font-family: 'Geist', sans-serif;
+}
+
+/* Premium Scrollbars */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #262626;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #404040;
+}
+
+/* This targets the snapshot clone specifically.
+   Libraries usually wrap the snapshot in a specific container or foreignObject.
+*/
+
+[data-html2canvas-ignore],
+/* Safety catch */
+foreignObject svg text {
+    /* FORCE text to be small inside SVGs */
+    font-family: Arial, sans-serif !important;
+    font-size: 10px !important;
+
+    /* This prevents the browser from auto-scaling text for readability */
+    text-rendering: geometricPrecision !important;
+    -webkit-font-smoothing: antialiased !important;
+}
+
+/* Specifically target Wokwi elements inside a snapshot */
+foreignObject wokwi-arduino-uno text,
+foreignObject .wokwi-element text {
+    font-size: 12px !important;
+    transform: none !important;
+    /* Stop it from double-scaling */
+}

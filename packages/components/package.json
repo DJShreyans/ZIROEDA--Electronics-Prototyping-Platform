@@ -1,0 +1,40 @@
+{
+  "name": "@ziroeda/components",
+  "version": "1.0.0",
+  "description": "ZiroEDA custom electronic components library",
+  "main": "dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "types": "./dist/esm/index.d.ts"
+    }
+  },
+  "repository": "https://github.com/Md-Juned-45/ZiroEDA_Components.git",
+  "author": "ZiroEDA Team",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "lit": "^3.0.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "rimraf": "^3.0.2",
+    "rollup": "^4.46.2",
+    "terser": "^5.43.1",
+    "typescript": "^5.9.0"
+  },
+  "scripts": {
+    "build": "rimraf dist && tsc --sourceMap false && tsc -m esnext --outDir dist/esm --sourceMap false && rollup -c rollup.config.mjs",
+    "typecheck": "tsc --noEmit"
+  }
+}

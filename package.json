@@ -1,0 +1,24 @@
+{
+  "name": "ziroeda",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @ziroeda/frontend dev",
+    "dev:backend": "pnpm --filter @ziroeda/backend dev",
+    "dev:all": "pnpm --filter @ziroeda/frontend --filter @ziroeda/backend --parallel dev",
+    "build:shared": "pnpm --filter @ziroeda/shared build",
+    "build:components": "pnpm --filter @ziroeda/components build",
+    "build:frontend": "pnpm --filter @ziroeda/frontend build",
+    "build": "pnpm run build:components && pnpm run build:frontend && node scripts/copy-dist.js",
+    "build:backend": "pnpm --filter @ziroeda/backend build",
+    "build:all": "pnpm run build && pnpm run build:backend",
+    "typecheck": "pnpm -r typecheck",
+    "clean": "rimraf packages/*/dist packages/*/node_modules node_modules"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.27",
+    "rimraf": "^5.0.5",
+    "undici-types": "^8.1.0"
+  }
+}

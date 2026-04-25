@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+packages/*/node_modules
+
+# Build outputs
+packages/frontend/dist
+.vercel
+
+# Environment files
+.env
+.env.local
+.env.*
+!.env.example
+
+# Git
+.git
+.gitignore
+
+# IDE
+.vscode
+.idea
+
+# Docs
+docs
+*.md
+!README.md
+
+# Frontend (not needed for backend deployment)
+packages/frontend
+packages/components
+
+# Test files
+**/*.test.ts
+**/*.spec.ts
+
+# Development files
+temp_components
+scripts
