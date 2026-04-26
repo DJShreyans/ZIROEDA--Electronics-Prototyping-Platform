@@ -117,7 +117,7 @@ export default async function handler(request: Request): Promise<Response> {
     }
 
     try {
-        const { contents, config, model } = await request.json();
+        const { contents, config, model } = await request.json() as any;
         const useIncremental = config?.useIncrementalSchema || false;
 
         // Server-side Key Access (Secure)

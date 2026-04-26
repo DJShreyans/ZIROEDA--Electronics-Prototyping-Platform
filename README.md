@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ZiroEDA - AI-Powered Circuit Design Platform
 
 A modern web-based circuit design and simulation platform powered by AI.
@@ -136,3 +137,7 @@ ZiroEDA is proudly supported by the **Google for Startups** program! ☁️
 
 ---
 Made with ❤️ by the ZiroEDA Team
+=======
+# ZIROEDA--Electronics-Prototyping-Platform
+AI-powered PCB design tool that converts user requirements into complete circuit schematics and layouts. Integrates automation, optimization, and intelligent routing to simplify electronics design, reduce development time, and enhance prototyping efficiency using modern EDA principles.
+>>>>>>> 9430435d1c03af0e2b4ef187fe67c1193bea2c68
